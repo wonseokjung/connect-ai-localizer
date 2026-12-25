@@ -1,6 +1,6 @@
 # connect-ai-localizer guide
 
-Your agent types these. `CL` is `npx github:wonseokjung/connect-ai-localizer` (or the path `install-skill` wrote into the skill).
+Your agent types these. `CL` is `npx --allow-git=all github:wonseokjung/connect-ai-localizer` (or the path `install-skill` wrote into the skill).
 
 ## start
 
@@ -57,7 +57,7 @@ Writes `review/<lang>.prompt.md`. Give it to a second reader and save the answer
 
 ## install
 
-    npx github:wonseokjung/connect-ai-localizer install-skill [--agent claude,codex,antigravity,cursor | --dir <folder>]
-    npx github:wonseokjung/connect-ai-localizer remove-skill
+    npx --allow-git=all github:wonseokjung/connect-ai-localizer install-skill [--agent claude,codex,antigravity,cursor | --dir <folder>]
+    npx --allow-git=all github:wonseokjung/connect-ai-localizer remove-skill
 
 The kit is copied to `~/.connect-ai/connect-ai-localizer/<version>/` with connect-ai-writer installed next to it, and the skill points there.

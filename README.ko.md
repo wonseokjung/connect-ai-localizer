@@ -12,12 +12,12 @@
 [![한국어 원문 옆에 영어, 일본어, 스페인어 글 여섯 개. 전부 검사까지 끝난 실제 결과예요](docs/showcase/preview.jpg)](examples/demo/)
 
 ```bash
-npx github:wonseokjung/connect-ai-localizer install-skill
+npx --allow-git=all github:wonseokjung/connect-ai-localizer install-skill
 ```
 
 설치는 이렇게 해요. 에이전트(Claude Code, Codex, Antigravity, Cursor) 채팅창에 위 한 줄을 붙여 넣고 설치해 달라고 하세요. 다 되면 새 채팅을 여시고 이렇게 말해 보세요. "이 글 영어, 일본어, 스페인어로 현지화해 줘." [connect-ai-writer](https://github.com/wonseokjung/connect-ai-writer)로 쓴 글은 그대로 넣으시면 돼요.
 
-직접 깔아야 하는 건 [Node.js](https://nodejs.org) 20.19 이상이랑 코딩 에이전트뿐이에요. 유료 API 키(돈 내고 받는 서비스 열쇠)도 필요 없어요. 내 글 없이 먼저 보고 싶으시면 `npx github:wonseokjung/connect-ai-localizer demo` 해 보세요.
+직접 깔아야 하는 건 [Node.js](https://nodejs.org) 20.19 이상, [Git](https://git-scm.com), 그리고 코딩 에이전트뿐이에요. 유료 API 키(돈 내고 받는 서비스 열쇠)도 필요 없어요. 내 글 없이 먼저 보고 싶으시면 `npx --allow-git=all github:wonseokjung/connect-ai-localizer demo` 해 보세요.
 
 ## 이런 걸 해 줘요
 
@@ -59,7 +59,7 @@ npx github:wonseokjung/connect-ai-localizer install-skill
 <!-- team:start -->
 ## CONNECT AI LAB의 AI 에이전트 팀 (14) · ELDO 브라우저
 
-AI 에이전트를 오픈소스로 하나씩 만들고 있어요. 필요한 에이전트부터 데려가 쓰거나, [ELDO 브라우저](https://eldobrowser.com)와 [`wonseokjung/eldo`](https://github.com/wonseokjung/eldo)로 14종 전체를 한 번에 설치할 수 있어요 (`npx github:wonseokjung/eldo`).
+AI 에이전트를 오픈소스로 하나씩 만들고 있어요. 필요한 에이전트부터 데려가 쓰거나, [ELDO 브라우저](https://eldobrowser.com)와 [`wonseokjung/eldo`](https://github.com/wonseokjung/eldo)로 14종 전체를 한 번에 설치할 수 있어요 (`npx --allow-git=root github:wonseokjung/eldo`).
 
 <table>
 <tr><td width="34%" valign="top"><b>ELDO 브라우저 · 통합 허브</b><br><a href="https://eldobrowser.com"><code>eldobrowser.com</code></a> · <a href="https://github.com/wonseokjung/eldo"><code>eldo</code></a></td><td valign="top">AI 에이전트가 일하는 무료 브라우저(macOS 공증 · Windows). 로그인은 한 번, 실행은 AI 에이전트가 맡고 결제와 인증은 대표님께 넘겨요.</td></tr>

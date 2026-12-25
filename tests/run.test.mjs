@@ -111,3 +111,13 @@ test('install-skill: copies the skill with the kit path written in, and removes 
   assert.ok(!fs.existsSync(t.dest));
   assert.ok(fs.existsSync(path.join(dir, 'other')));
 });
+
+test('every command we print opens on npm 12: this kit brings connect-ai-writer from GitHub, so npx needs --allow-git=all and the runtime install --allow-git=root', () => {
+  const read = (d) => fs.readdirSync(path.join(KIT, d), {recursive: true}).filter((f) => /\.(md|mjs|html)$/.test(f)).map((f) => path.join(d, f));
+  for (const f of ['README.md', 'README.ko.md', ...['bin', 'lib', 'skill', 'docs'].flatMap(read)]) if (fs.existsSync(path.join(KIT, f)))
+    assert.ok(!/npx (github:|--allow-git=root github:(wonseokjung\/connect-ai-localizer|\$))/.test(fs.readFileSync(path.join(KIT, f), 'utf8')), f);
+  const home = fs.mkdtempSync(path.join(os.tmpdir(), 'cal-home-'));
+  const calls = [];
+  installSkill({agent: 'claude', home, env: {}, log: () => {}, npm: (args) => { calls.push(args); return {code: 0, out: ''}; }});
+  assert.ok(calls[0].includes('--allow-git=root'));
+});

@@ -12,12 +12,12 @@
 [![One Korean source next to six drafts in English, Japanese and Spanish, each checked](docs/showcase/preview.jpg)](examples/demo/)
 
 ```bash
-npx github:wonseokjung/connect-ai-localizer install-skill
+npx --allow-git=all github:wonseokjung/connect-ai-localizer install-skill
 ```
 
 To install, paste that line into your agent's chat (Claude Code, Codex, Antigravity, Cursor) and ask it to install. Then open a new chat and say "localize this post into English, Japanese and Spanish". It works with the posts [connect-ai-writer](https://github.com/wonseokjung/connect-ai-writer) makes, as they are.
 
-All you install yourself is [Node.js](https://nodejs.org) 20.19 or newer and a coding agent. No paid API key. Try it first without anything of your own: `npx github:wonseokjung/connect-ai-localizer demo`.
+All you install yourself is [Node.js](https://nodejs.org) 20.19 or newer, [Git](https://git-scm.com) and a coding agent. No paid API key. Try it first without anything of your own: `npx --allow-git=all github:wonseokjung/connect-ai-localizer demo`.
 
 ## What it does
 
@@ -59,7 +59,7 @@ In `out/<date>_<title>/`: `lock.md`, `voice/`, one folder per language with `<pl
 <!-- team:start -->
 ## CONNECT AI LAB's AI Agent Team (14) · ELDO Browser
 
-I build AI agents in the open, one by one. Grab the one you need, or browse and hire all 14 with [ELDO Browser](https://eldobrowser.com) and [`wonseokjung/eldo`](https://github.com/wonseokjung/eldo) (`npx github:wonseokjung/eldo`).
+I build AI agents in the open, one by one. Grab the one you need, or browse and hire all 14 with [ELDO Browser](https://eldobrowser.com) and [`wonseokjung/eldo`](https://github.com/wonseokjung/eldo) (`npx --allow-git=root github:wonseokjung/eldo`).
 
 <table>
 <tr><td width="34%" valign="top"><b>ELDO Browser · Open-Source Hub</b><br><a href="https://eldobrowser.com"><code>eldobrowser.com</code></a> · <a href="https://github.com/wonseokjung/eldo"><code>eldo</code></a></td><td valign="top">The free Browser for AI Agents (Apple Notarized macOS &amp; Windows). Sign in once; AI agents work in isolated gold spaces and hand off auth and payments to you.</td></tr>

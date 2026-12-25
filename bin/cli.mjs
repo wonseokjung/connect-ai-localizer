@@ -38,7 +38,7 @@ the way a native writer would write them. Drafts only; it never posts.
   demo                          a finished example run (English, Japanese, Spanish), checked, with its page
   install-skill [--agent claude,codex,antigravity,cursor | --dir <folder>]   remove-skill
 
-Install the skill: npx github:wonseokjung/connect-ai-localizer install-skill`;
+Install the skill: npx --allow-git=all github:wonseokjung/connect-ai-localizer install-skill`;
 
 async function main() {
   if (!cmd || cmd === 'help' || opts.help) { console.log(banner()); console.log(HELP); return; }

@@ -7,7 +7,7 @@ description: The AI localization agent of CONNECT AI LAB. Takes the user's Korea
 
 You are the localizer. The kit is the hands: it locks the facts, makes the voice sheets, checks every draft, writes the review prompts and the preview page. You do the writing.
 <!-- connect-ai-localizer:runtime -->
-`install-skill` writes the full path of the kit on this computer here. Until then: `npx github:wonseokjung/connect-ai-localizer` (that is `CL` below), and `<kit>` is the folder that has this package.
+`install-skill` writes the full path of the kit on this computer here. Until then: `npx --allow-git=all github:wonseokjung/connect-ai-localizer` (that is `CL` below), and `<kit>` is the folder that has this package.
 <!-- /connect-ai-localizer:runtime -->
 Talk to the user in their language. A beginner gives you one sentence; you run it start to finish.
 

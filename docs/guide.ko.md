@@ -1,6 +1,6 @@
 # connect-ai-localizer 사용 설명서
 
-명령은 에이전트가 대신 쳐요. `CL`은 `npx github:wonseokjung/connect-ai-localizer`예요(설치하고 나면 스킬 안에 적힌 경로).
+명령은 에이전트가 대신 쳐요. `CL`은 `npx --allow-git=all github:wonseokjung/connect-ai-localizer`예요(설치하고 나면 스킬 안에 적힌 경로).
 
 ## start: 시작하기
 
@@ -56,5 +56,5 @@ AI 티 나는 데를 표시하고, 1,000자당 점수를 매겨요(2 이하면 �
 
 ## 설치
 
-    npx github:wonseokjung/connect-ai-localizer install-skill [--agent claude,codex,antigravity,cursor | --dir <폴더>]
-    npx github:wonseokjung/connect-ai-localizer remove-skill
+    npx --allow-git=all github:wonseokjung/connect-ai-localizer install-skill [--agent claude,codex,antigravity,cursor | --dir <폴더>]
+    npx --allow-git=all github:wonseokjung/connect-ai-localizer remove-skill
